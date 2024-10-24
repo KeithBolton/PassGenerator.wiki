@@ -27,4 +27,4 @@ Des milliards de combinaisons possibles :
 
 Votre retour est précieux ! Merci de nous faire part de vos remarques et des éventuels bugs pour continuer à améliorer PassGenerator.
 
-Votre antivirus pourrait reconnaître PassGenerator comme une menace potentielle. Veuillez le laisser analyser le fichier jusqu'à ce qu'il soit validé
+Votre antivirus pourrait reconnaître PassGenerator comme une menace potentielle. Veuillez le laisser analyser le fichier jusqu'à ce qu'il soit validé puis utilisez PassGenerator.
