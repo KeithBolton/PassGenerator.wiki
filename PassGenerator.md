@@ -2,6 +2,8 @@
 
 Avec **PassGenerator**, ne laissez plus jamais vos mots de passe au hasard. Notre utilitaire innovant exploite une vaste base de caractères, intégrant divers alphabets modernes et une multitude de caractères spéciaux. Contrairement aux générateurs classiques, **PassGenerator** enrichit considérablement la liste des caractères spéciaux, vous garantissant des mots de passe véritablement uniques.
 
+![PassGenerator](https://i.ibb.co/8YTp3dR/passgenerator.png)
+
 
 **Trois niveaux de sécurité à chaque génération :**
 
