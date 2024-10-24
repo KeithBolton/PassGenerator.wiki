@@ -15,6 +15,18 @@ Avec **PassGenerator**, ne laissez plus jamais vos mots de passe au hasard. Notr
 
 Chaque type de mot de passe a été rigoureusement testé sur nordpass.com pour évaluer sa robustesse et le temps nécessaire pour le percer. Le mot de passe Soft est déjà reconnu comme fort, avec des années de travail pour tenter de le déchiffrer. Quant aux mots de passe Hard et Secure, ils nécessiteraient des siècles pour être compromis !
 
+**Password Soft**
+
+![Password Soft](https://i.ibb.co/JQzgt4J/password-soft.png)
+
+**Password Hard**
+
+![Password Hard](https://i.ibb.co/JFW38nS/password-hard.png)
+
+**Password Secure**
+
+![Password Secure](https://i.ibb.co/0h8DXbf/password-secure.png.png)
+
 
 Des milliards de combinaisons possibles :
 
@@ -22,7 +34,7 @@ Des milliards de combinaisons possibles :
 * Avec répétition de caractères : Des combinaisons impressionnantes allant de 5 142 169 047 974 500 000 à 359 527 197 547 200 000 000 000 000 000 000 000 000 000 000 000 000 000 000 !
 
 
-**PassGenerator** est disponible gratuitement dans sa version test.
+**PassGenerator** est disponible gratuitement dans sa version test depuis ce lien : [**Télécharger PassGenerator**](https://mega.nz/folder/RQgjgCBT#QaWAZlK5Ic2NmDSWEgFcQQ)
 
 
 Votre retour est précieux ! Merci de nous faire part de vos remarques et des éventuels bugs pour continuer à améliorer PassGenerator.
